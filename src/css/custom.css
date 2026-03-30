@@ -1,0 +1,62 @@
+:root {
+  --ifm-color-primary: #a78bfa;
+  --ifm-color-primary-dark: #8b6cf7;
+  --ifm-color-primary-darker: #7c5cf5;
+  --ifm-color-primary-darkest: #5b34f0;
+  --ifm-color-primary-light: #c4b5fd;
+  --ifm-color-primary-lighter: #d4c9fe;
+  --ifm-color-primary-lightest: #ede9fe;
+  --ifm-font-family-base: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif;
+  --ifm-font-family-monospace: "SF Mono", "Fira Code", "Cascadia Code", Menlo, Consolas, monospace;
+  --ifm-code-font-size: 90%;
+}
+
+[data-theme='dark'] {
+  --ifm-background-color: #0a0a0a;
+  --ifm-background-surface-color: #111;
+  --ifm-color-primary: #a78bfa;
+  --ifm-color-primary-dark: #8b6cf7;
+  --ifm-color-primary-darker: #7c5cf5;
+  --ifm-color-primary-darkest: #5b34f0;
+  --ifm-color-primary-light: #c4b5fd;
+  --ifm-color-primary-lighter: #d4c9fe;
+  --ifm-color-primary-lightest: #ede9fe;
+  --ifm-navbar-background-color: #0a0a0a;
+  --ifm-footer-background-color: #050505;
+  --ifm-toc-border-color: #1a1a1a;
+  --ifm-color-emphasis-300: #333;
+}
+
+[data-theme='dark'] .navbar {
+  border-bottom: 1px solid #1a1a1a;
+}
+
+[data-theme='dark'] .footer {
+  border-top: 1px solid #1a1a1a;
+}
+
+/* Code blocks */
+[data-theme='dark'] pre {
+  background-color: #111 !important;
+  border: 1px solid #1a1a1a;
+}
+
+/* Sidebar */
+[data-theme='dark'] .menu {
+  background-color: #0a0a0a;
+}
+
+/* Table styling */
+table {
+  display: table;
+  width: 100%;
+}
+
+th {
+  text-align: left;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
