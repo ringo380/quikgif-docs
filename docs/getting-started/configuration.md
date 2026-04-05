@@ -18,6 +18,12 @@ Open settings from the menubar icon dropdown. The settings window has three tabs
 | Show Cursor | On/Off | On | Include the mouse cursor in recordings |
 | Default Save Location | Any folder | -- | Where GIFs are saved by default (via folder picker) |
 | Launch at Login | On/Off | Off | Start QuikGIF when you log in (via SMAppService) |
+| Optimize File Size | On/Off | Off | Enable frame diffing to skip unchanged pixels between frames |
+| Show Preview | On/Off | Off | Review the GIF before copying, saving, or sharing |
+| Max Duration | 30s, 1m, 2m, 5m, 10m, Unlimited | Unlimited | Auto-stop recording after the specified duration |
+| Output Format | GIF, WebP | GIF | Output file format |
+| Max File Size | No Limit, 1 MB, 2 MB, 5 MB, 10 MB | No Limit | Automatically reduces quality to fit the size limit (GIF only) |
+| Recording Shortcut | Any key combo | Cmd+Shift+6 | Global hotkey for starting/stopping recordings |
 
 ### Appearance
 
